@@ -1,3 +1,0 @@
-# Excel Layout Adjuster
-
-Initializing...

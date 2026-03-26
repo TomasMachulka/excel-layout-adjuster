@@ -1,0 +1,15 @@
+packages:
+  "framer-motion": "Smooth layout transitions and animations between steps"
+  "react-dropzone": "Beautiful drag and drop file uploading"
+  "@dnd-kit/core": "Drag and drop core for column management"
+  "@dnd-kit/sortable": "Sortable lists for column sub-tables"
+  "@dnd-kit/utilities": "Utilities for drag and drop"
+  "clsx": "Classname utility for components"
+  "tailwind-merge": "Tailwind class merging for components"
+  "lucide-react": "Icons for UI elements"
+
+images: []
+
+notes:
+  - using @workspace/api-client-react for generated TanStack Query hooks
+  - relying on browser native base64 to Blob conversion for file download

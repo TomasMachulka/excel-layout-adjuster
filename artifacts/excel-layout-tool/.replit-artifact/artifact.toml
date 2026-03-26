@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Excel Layout Adjuster"
+version = "1.0.0"
+id = "artifacts/excel-layout-tool"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 19989
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/excel-layout-tool run dev"
+
+[services.env]
+PORT = "19989"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/excel-layout-tool", "run", "build"]
+publicDir = "artifacts/excel-layout-tool/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
